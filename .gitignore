@@ -1,0 +1,15 @@
+# Modelos generados por el notebook
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+env/
+.venv/
